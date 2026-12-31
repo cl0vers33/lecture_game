@@ -2,6 +2,12 @@
 
 手机上的双摇杆弹幕肉鸽，Flutter 课程期末项目。左半屏拖动移动，右半屏拖动射击，在五层随机地牢里清房间、捡道具、打 Boss；所有画面与音效都由代码实时生成，没有任何外部素材。
 
+## 界面预览
+
+| 战斗画面（手机截图） | 实机运行 |
+| --- | --- |
+| [![战斗画面](screenshots/game_combat.jpg)](screenshots/game_combat.jpg) | [![实机运行](screenshots/device.jpg)](screenshots/device.jpg) |
+
 ## 功能
 
 * **双摇杆操作**：左半屏拖动移动，右半屏拖动瞄准射击；桌面端可用 WASD + 方向键
