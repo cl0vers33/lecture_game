@@ -33,7 +33,7 @@
 | 本地存储  | `core/settings.dart`、`data/repositories/record_repository.dart` | `shared_preferences` 保存设置与历史记录                   |
 | 多语言   | `core/l10n.dart`              | 自建 `ValueNotifier` 文案控制器，三套字典                   |
 | 音效    | `core/audio_manager.dart`     | `audioplayers` 播放 `tool/gen_audio.dart` 生成的 wav     |
-| 手机适配  | `features/game/game_page.dart` | 锁定竖屏、战斗沉浸式全屏、HUD 与摇杆按屏幕短边缩放                     |
+| 手机适配  | `features/game/game_page.dart` | 锁定横屏、战斗沉浸式全屏、HUD 与摇杆按屏幕短边缩放                     |
 
 ## 开发
 
@@ -56,7 +56,7 @@ adb install -r build/app/outputs/flutter-apk/app-release.apk
 
 ```
 lib/
-├── main.dart                 入口：锁定竖屏、系统栏样式
+├── main.dart                 入口：锁定横屏、系统栏样式
 ├── app.dart                  MaterialApp 与主题、多语言作用域
 ├── core/
 │   ├── audio_manager.dart    音效播放

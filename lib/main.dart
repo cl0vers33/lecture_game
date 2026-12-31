@@ -8,8 +8,11 @@ import 'core/l10n.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  // 游戏为竖屏双摇杆布局，锁定竖屏避免旋转时布局与渲染异常。
-  await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
+  // 游戏为横屏双摇杆布局，锁定横屏避免旋转时布局与渲染异常。
+  await SystemChrome.setPreferredOrientations([
+    DeviceOrientation.landscapeLeft,
+    DeviceOrientation.landscapeRight,
+  ]);
   await SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(
