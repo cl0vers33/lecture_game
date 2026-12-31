@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 与 Flutter 端 AppColors.bgDeep 保持一致，避免启动/窗口露出浅灰底色 -->
+    <color name="game_bg">#FF171021</color>
+</resources>
